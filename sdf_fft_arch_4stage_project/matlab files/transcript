@@ -1,0 +1,67 @@
+# do run_sim.do
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/fixed_round_sat.sv 
+# -- Compiling module fixed_round_sat
+# 
+# Top level modules:
+# 	fixed_round_sat
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/generic_butterfly.sv 
+# -- Compiling module generic_butterfly
+# 
+# Top level modules:
+# 	generic_butterfly
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/generic_cmult.sv 
+# -- Compiling module generic_cmult
+# 
+# Top level modules:
+# 	generic_cmult
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/twiddle_rom.sv 
+# -- Compiling module twiddle_rom
+# 
+# Top level modules:
+# 	twiddle_rom
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/sdf_stage_ctrl.sv 
+# -- Compiling module sdf_stage_ctrl
+# 
+# Top level modules:
+# 	sdf_stage_ctrl
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/sdf_stage.sv 
+# -- Compiling module sdf_stage
+# 
+# Top level modules:
+# 	sdf_stage
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:23:52 on Aug 13,2026
+# vlog -sv -timescale 1ns/1ps ../RTL/tb_sdf_fft_top.sv 
+# ** Error: (vlog-7) Failed to open design unit file "../RTL/tb_sdf_fft_top.sv" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 23:23:52 on Aug 13,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/intelFPGA/18.1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./run_sim.do line 29
+# C:/intelFPGA/18.1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog -sv -timescale "1ns/1ps" ../RTL/tb_sdf_fft_top.sv"
