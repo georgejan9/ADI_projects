@@ -1,0 +1,60 @@
+64-QAM MATLAB Project — Validation Report
+Generated: 27-Aug-2026 18:40:51
+PASSED: 56 / FAILED: 0 / TOTAL: 56
+
+PASS | M = 64 | 
+PASS | bitsPerSymbol = 6 | 
+PASS | randomSeed set | 
+PASS | numBits >= 100000 | 
+PASS | SNR range valid | 
+PASS | Unit average power (within 1%) | avgPow=1.000000
+PASS | Perfect loopback BER = 0 | BER=0.00e+00
+PASS | Channel unit energy (within 1e-10) | energy=1.0000000000
+PASS | Channel length correct | 
+PASS | Signal alignment length equality | 
+PASS | Signal alignment content correct | maxErr=0.00e+00
+PASS | Equalizer coefficients non-empty | 
+PASS | Equalizer length correct | 
+PASS | Equalizer delay valid | 
+PASS | Equalizer no NaN values | 
+PASS | Equalizer no Inf values | 
+PASS | V1: BER_AWGN vector correct length | 
+PASS | V1: BER_AWGN no NaN | 
+PASS | V1: BER_AWGN in [0,1] | 
+PASS | V1: BER decreases with SNR (AWGN) | 
+PASS | V1: EQ improves BER vs no-EQ (high SNR half) | 
+PASS | V1: EVM_AWGN positive | 
+PASS | V1: EVM decreases with SNR (AWGN) | 
+PASS | V1: MSE data saved | 
+PASS | V1: results file exists | 
+PASS | V1: CSV exists | 
+PASS | V2: BER_LMS no NaN | 
+PASS | V2: BER_LMS in [0,1] | 
+PASS | V2: EVM_LMS positive | 
+PASS | V2: LMS weights non-trivial | ||w||=1.2162
+PASS | V2: MSE curve saved | 
+PASS | V2: Tap history saved | 
+PASS | V2: 3-mode tracking — continuous adaptation MSE saved | 
+PASS | V2: 3-mode tracking — frozen coefficients MSE saved | 
+PASS | V2: 3-mode tracking — decision-directed MSE saved | 
+PASS | V2: Frozen MSE >= continuous after channel switch (mode divergence confirmed) | frozen=1.591e-02, continuous=1.573e-02
+PASS | V2: results file exists | 
+PASS | FP: results for all word lengths | 
+PASS | FP: BER_FP no NaN | 
+PASS | FP: SQNR available | 
+PASS | FP: overflow count available | 
+PASS | FP: saturation count available | 
+PASS | FP: higher wordlen has lower BER or equal | 
+PASS | FP: results file exists | 
+PASS | Report CSV exists | 
+PASS | Report MAT exists | 
+PASS | Report TXT exists | 
+PASS | Figure exists: ideal_64qam_constellation.png | 
+PASS | Figure exists: channel_response.png | 
+PASS | Figure exists: ber_equalizer_comparison_ber.png | 
+PASS | Figure exists: lms_learning_curve_learning_curve.png | 
+PASS | Figure exists: fixed_vs_floating_ber.png | 
+PASS | determineIntegerBits: zero input | 
+PASS | determineIntegerBits: value < 1 | iB=1 fB=14
+PASS | determineIntegerBits: value = 1.0 | iB=1 fB=14
+PASS | determineIntegerBits: value = 8.0 | iB=5 fB=10

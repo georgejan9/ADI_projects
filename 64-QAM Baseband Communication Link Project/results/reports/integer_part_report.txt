@@ -1,0 +1,45 @@
+64-QAM MATLAB Project — Integer-Part / Range Analysis Report
+Generated: 27-Aug-2026 18:26:45
+
+Signal                             minVal   maxVal   maxAbs  intBits    OvfRisk
+--------------------------------------------------------------------------------
+input_signal                      -1.6633   1.6705   2.2226        3     MEDIUM
+equalizer_state                   -1.6633   1.6705   2.2226        3     MEDIUM
+equalizer_coefficients            -0.4959   1.1080   1.1080        2        LOW
+equalizer_output                  -1.2180   1.2183   1.6752        2        LOW
+desired_symbol                    -1.0788   1.0788   1.5256        2        LOW
+error_signal                      -1.0235   1.0968   1.4580        2        LOW
+lms_update_term                   -0.0002   0.0001   0.0002        1        LOW
+accumulator                      -27.0900  27.0900  27.0900        6       HIGH
+
+Word-Length Recommendations:
+
+  16-bit format:
+    input_signal                    intBits=3, fracBits=12
+    equalizer_state                 intBits=3, fracBits=12
+    equalizer_coefficients          intBits=2, fracBits=13
+    equalizer_output                intBits=2, fracBits=13
+    desired_symbol                  intBits=2, fracBits=13
+    error_signal                    intBits=2, fracBits=13
+    lms_update_term                 intBits=1, fracBits=14
+    accumulator                     intBits=6, fracBits=9
+
+  12-bit format:
+    input_signal                    intBits=3, fracBits=8
+    equalizer_state                 intBits=3, fracBits=8
+    equalizer_coefficients          intBits=2, fracBits=9
+    equalizer_output                intBits=2, fracBits=9
+    desired_symbol                  intBits=2, fracBits=9
+    error_signal                    intBits=2, fracBits=9
+    lms_update_term                 intBits=1, fracBits=10
+    accumulator                     intBits=6, fracBits=5
+
+  8-bit format:
+    input_signal                    intBits=3, fracBits=4
+    equalizer_state                 intBits=3, fracBits=4
+    equalizer_coefficients          intBits=2, fracBits=5
+    equalizer_output                intBits=2, fracBits=5
+    desired_symbol                  intBits=2, fracBits=5
+    error_signal                    intBits=2, fracBits=5
+    lms_update_term                 intBits=1, fracBits=6
+    accumulator                     intBits=6, fracBits=1
